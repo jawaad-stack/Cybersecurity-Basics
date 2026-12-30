@@ -484,3 +484,61 @@ Completing all eight CISSP security domains helped me understand that cybersecur
 These foundations are directly relevant to my continued learning in cybersecurity and my longer-term interest in cloud security.
 
 **Core principle:** Understand the threat, identify the vulnerability, protect the asset, apply the appropriate security controls and verify that those controls are working.
+
+
+## 12. Different Types of Hackers and Threat Actors
+
+A **hacker** is someone who uses technical knowledge to understand, test, modify or gain access to computer systems. The word does not automatically mean a criminal. Hackers are often classified by their authorisation, intentions and activities.
+
+A **threat actor** is a person or group that poses or may pose a cybersecurity threat. Some hacker categories describe how someone operates, while threat-actor categories often describe their role, capability or motivation. These classifications can overlap.
+
+### 12.1 Hacker Types Based on Authorisation and Intent
+
+- **White-hat hackers (ethical hackers):** Work with permission to assess systems, identify vulnerabilities and help organisations improve security. They follow an agreed scope and report findings responsibly.
+- **Black-hat hackers:** Access or use systems without permission for harmful or illegal purposes, such as stealing information, disrupting services or committing fraud.
+- **Grey-hat hackers:** May access or test systems without permission, but do not necessarily act with the same malicious intent as black-hat hackers. Lack of authorisation still makes such activity inappropriate and potentially unlawful.
+
+### 12.2 Categories Based on Permission or Role
+
+- **Authorised hackers / security researchers:** Have explicit permission to test systems, usually within a defined scope, such as an approved penetration test or bug-bounty programme.
+- **Semi-authorised or conditionally authorised researchers:** May have limited permission under specific programme rules or disclosure arrangements. Permission applies only within the stated scope; it must not be assumed to cover other systems or activities.
+- **Unauthorised hackers:** Access, test or interfere with systems without the owner's permission. Good intentions do not automatically make unauthorised access acceptable.
+
+### 12.3 Other Common Hacker and Threat-Actor Categories
+
+- **Script kiddies:** People with limited technical understanding who rely on tools, scripts or techniques developed by others. Their skill level may be limited, but their actions can still cause disruption.
+- **Cybercriminals:** Individuals or organised groups who use technology for criminal gain, often involving fraud, theft, extortion or sale of stolen information.
+- **Hacktivists:** Individuals or groups whose cyber activities are motivated by political, social or ideological causes. Their actions may include unauthorised disruption or disclosure of information.
+- **Insider threats:** Risks originating from people who have legitimate access to an organisation's systems or information. An insider threat may be malicious, negligent or caused by an account being compromised.
+- **Advanced Persistent Threat (APT) groups:** Capable threat actors that conduct targeted, sophisticated and persistent campaigns. They may seek espionage, intellectual property or strategic access. Some are associated with nation-state interests, but the term describes a style and level of threat activity rather than proving who sponsored a campaign.
+- **Hackers-for-hire:** Individuals or groups paid by another party to conduct cyber activities. The legality and ethics depend on authorisation, scope and the nature of the work.
+- **Vigilantes:** Individuals or groups who take cyber actions because they believe they are enforcing justice or responding to wrongdoing. Their personal justification does not grant legal authorisation.
+
+### 12.4 Important Differences
+
+| Category | What the label mainly describes |
+|---|---|
+| White-hat, black-hat, grey-hat | Ethical approach, intent and relationship to authorisation |
+| Authorised, semi-authorised, unauthorised | Whether and how permission has been granted |
+| Script kiddie | Skill level and reliance on pre-built tools |
+| Cybercriminal | Criminal motivation or activity |
+| Hacktivist | Political, social or ideological motivation |
+| Insider threat | Relationship to the organisation and access |
+| APT | Capability, targeting and persistent campaign behaviour |
+| Hacker-for-hire | Working on behalf of a paying client |
+| Vigilante | Self-appointed enforcement motivation |
+
+These labels are not mutually exclusive. For example, a hacktivist may also be an unauthorised actor, and an insider threat may involve a person who is negligent rather than deliberately malicious. An APT is a description of a threat campaign or group, not simply another name for a black-hat hacker.
+
+### 12.5 Security Analyst Perspective
+
+When investigating a potential threat, an analyst should avoid assigning a label based only on an alert or an assumption about motivation. Instead, analysts should examine authorised evidence and assess:
+
+- What activity occurred and which systems or data were affected?
+- Was the activity authorised and within an approved scope?
+- What access did the account or person have?
+- What evidence indicates malicious, negligent or compromised activity?
+- What was the apparent objective, and how confident is that assessment?
+- What containment, reporting and response procedures apply?
+
+**Key lesson:** Classifying a threat actor helps structure risk assessment, but conclusions must be evidence-based. Authorisation, behaviour, capability and motivation are separate factors.
