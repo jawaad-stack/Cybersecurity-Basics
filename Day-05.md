@@ -1,150 +1,247 @@
-# Day 05 — Threat Actors, Security Attacks & CISSP Security Domains
+# Day 05 — Cybersecurity Threats, Vulnerabilities & CISSP Security Domains
 
 **Date:** 2026-12-30  
-**Learning Area:** Cybersecurity Fundamentals  
-**Focus:** Threat actors, hacker categories, security attack concepts, and the eight CISSP security domains
+**Learning area:** Cybersecurity Fundamentals  
+**Focus:** Historical cyberattacks, social engineering, vulnerability management, and CISSP Security Domains 1–4
 
 ## Learning Overview
 
-Today I studied the people and groups behind cybersecurity threats, different categories of hackers, common security attack types, and how security responsibilities are organised across the eight CISSP domains. I also practised identifying the correct domain based on real-world security tasks.
+Today I explored how cybersecurity attacks have evolved, why historical incidents still matter, how social engineering targets people, and how organisations manage vulnerabilities. I also studied the first four CISSP security domains and connected their responsibilities to practical security work and cloud environments.
 
-## 1. Threat Actors
+## 1. Why Historical Cyberattacks Matter
 
-A **threat actor** is a person, group or organisation that carries out or may carry out actions that could harm systems, networks or data. Threat actors can have different motivations, resources and levels of technical skill.
+Cybersecurity is constantly evolving, but many modern attacks build on older techniques. Studying earlier incidents helps security professionals recognise recurring patterns, understand how weaknesses are exploited, and improve prevention, detection and response.
 
-### Advanced Persistent Threats (APTs)
+### Brain Virus (1986)
 
-- An APT is a sophisticated, persistent and usually targeted threat.
-- APT activity may involve long-term access to an organisation's systems.
-- Common motivations include espionage, intellectual-property theft and strategic disruption.
-- APTs may be associated with nation-state interests, but not every advanced or persistent threat should automatically be described as nation-state activity.
+- The Brain virus is widely recognised as one of the earliest PC viruses.
+- It demonstrated how malicious code could spread through infected floppy disks and affect other computers.
+- It helped draw attention to the need for malware awareness and antivirus protection.
 
-**Defensive focus:** Monitor unusual activity, investigate alerts, apply least privilege, maintain visibility across systems and prepare incident-response procedures.
+### Morris Worm (1988)
 
-### Insider Threats
+- The Morris worm was an early, significant internet worm.
+- Unlike a virus that typically attaches to a host file, a worm can spread independently across connected systems.
+- The incident exposed how rapidly a self-propagating program could affect networked computers.
+- It helped motivate stronger coordination in incident response, including the development of the Computer Emergency Response Team (CERT) at Carnegie Mellon University.
 
-An insider threat involves risk originating from someone who has legitimate access to an organisation's systems or information.
+### LoveLetter / ILOVEYOU (2000)
 
-Main categories:
+- The LoveLetter incident spread through email and relied on recipients opening a seemingly attractive attachment.
+- It demonstrated how attackers can combine malicious code with social engineering.
+- It highlighted the importance of user awareness, email security, safe attachment handling and timely incident response.
 
-- **Malicious insider:** Intentionally misuses access to cause harm or steal information.
-- **Negligent insider:** Accidentally creates risk, for example by mishandling sensitive information.
-- **Compromised insider:** An employee's account or device is taken over and misused by an outside attacker.
+### Equifax Data Breach (2017)
 
-**Defensive focus:** Apply least privilege, review access regularly, provide security awareness training and monitor unusual access patterns.
+- The Equifax breach demonstrated the serious consequences of failing to address a known software vulnerability.
+- It exposed sensitive personal information and showed how weaknesses in an organisation's systems can affect large numbers of people.
+- Key lessons include maintaining an accurate asset inventory, applying security updates promptly, monitoring systems, and having effective vulnerability-management processes.
 
-### Hacktivists
+### Lessons from Historical Incidents
 
-Hacktivists use digital activity to promote political, social or ideological causes. Their motivations are generally different from those of financially motivated cybercriminals.
+- Old attack techniques can reappear in modified forms.
+- Human behaviour can be as important as technical weaknesses.
+- Known vulnerabilities need to be identified, prioritised and remediated.
+- Organisations need monitoring, incident-response plans and clear communication.
+- Security is an ongoing process, not a one-time installation of protective software.
 
-## 2. Hacker Categories
+## 2. Social Engineering
 
-The term **hacker** describes someone with technical knowledge or skills used to explore, test or access computer systems. The legality and ethics of the activity depend on authorization, scope and behaviour.
+**Social engineering** is the use of manipulation or deception to persuade people to reveal information, grant access or perform an action that creates a security risk.
 
-- **Authorised / ethical hackers:** Work with permission to identify weaknesses and help improve security. Their work must stay within an agreed scope.
-- **Semi-authorised security researchers:** May investigate or report vulnerabilities under responsible-disclosure or bug-bounty arrangements. Permission and program rules determine what testing is allowed.
-- **Unauthorised / unethical hackers:** Access or interfere with systems without permission.
+Instead of directly defeating a technical control, an attacker may try to exploit trust, urgency, fear, curiosity or a person's willingness to help.
 
-Other terms:
+### Common Forms
 
-- **New or unskilled actors (sometimes called script kiddies):** People who rely heavily on tools or instructions created by others and may have limited understanding of the technology.
-- **Hackers-for-hire:** Individuals or groups paid to conduct hacking-related activity. The legality depends on the authorization and purpose.
-- **Vigilantes:** Individuals who take enforcement or retaliatory actions into their own hands, often without legal authority.
+- **Phishing:** Deceptive messages designed to trick people into revealing information or taking an unsafe action.
+- **Spear phishing:** Phishing tailored to a particular person or organisation.
+- **Whaling:** Targeted social engineering aimed at senior or high-value individuals.
+- **Smishing:** Phishing delivered through SMS or text messages.
+- **Vishing:** Social engineering conducted through voice calls.
+- **Business Email Compromise (BEC):** Fraud that abuses or impersonates business email accounts and trusted business relationships.
 
-### White Hat, Grey Hat and Black Hat
+### Warning Signs
 
-- **White hat:** Works with authorization and follows agreed rules.
-- **Grey hat:** May act without permission even when the stated intention is to expose a weakness; unauthorised access is still not automatically acceptable.
-- **Black hat:** Uses hacking skills for malicious or unlawful purposes.
+- Unexpected requests for passwords, verification codes or sensitive information.
+- Messages that create unusual urgency or pressure.
+- Unexpected attachments or links.
+- Sender addresses or domains that do not match the claimed organisation.
+- Requests to bypass normal approval or payment procedures.
+- A message that seems unusual for the person or organisation supposedly sending it.
 
-**Important distinction:** Threat-actor categories describe who may pose a threat and their motivations or position. Hacker categories describe how people use technical skills, particularly whether their actions are authorised and ethical.
+### Defensive Practices
 
-## 3. Common Security Attack Categories
+- Verify unusual requests using a separate, trusted communication channel.
+- Do not share passwords or one-time verification codes.
+- Check sender details and unexpected links carefully.
+- Report suspicious messages through the organisation's approved process.
+- Use multi-factor authentication and email security controls.
+- Provide regular security-awareness training.
 
-### Password Attacks
+**Analyst perspective:** When investigating a suspected phishing incident, preserve the relevant message and report details, identify affected accounts or devices, review available security logs, and follow the organisation's incident-response procedure.
 
-- **Brute-force attack:** Repeatedly attempts possible passwords or credentials. Defences include rate limiting, account lockout policies designed to avoid abuse, strong unique passwords and multi-factor authentication.
-- **Rainbow-table attack:** Uses precomputed hash tables to try to match password hashes. Unique salts and modern password-hashing algorithms make this approach much less effective.
+## 3. Vulnerability Management
 
-### Social Engineering
+A **vulnerability** is a weakness in software, hardware, configuration or a process that could be exploited and affect the confidentiality, integrity or availability of systems and information.
 
-Social engineering manipulates people into disclosing information or taking unsafe actions. Examples include phishing, smishing, vishing, spear phishing, whaling and business email compromise.
+**Vulnerability management** is the continuous process of identifying, assessing, prioritising, addressing and verifying vulnerabilities.
 
-**Defensive focus:** Verify unusual requests through a separate trusted channel, be cautious with unexpected links and attachments, and report suspicious messages.
+### Main Stages
 
-### Physical and Supply-Chain Risks
+1. **Identify assets:** Maintain an inventory of devices, applications, services and systems.
+2. **Discover vulnerabilities:** Use approved vulnerability assessments, security advisories, configuration reviews and other sources.
+3. **Assess risk:** Consider severity, exploitability, exposure, business importance and the sensitivity of affected data.
+4. **Prioritise remediation:** Address the most significant risks first rather than treating every finding as equally urgent.
+5. **Remediate or mitigate:** Apply patches, correct configurations, upgrade software, restrict exposure or use compensating controls.
+6. **Verify:** Confirm that the weakness has been addressed and that the fix has not introduced new problems.
+7. **Document and monitor:** Record decisions, exceptions, owners and deadlines, and continue monitoring for new vulnerabilities.
 
-- Physical security threats can involve attempts to misuse removable media, devices or access to facilities.
-- A **supply-chain attack** targets an organisation through a supplier, service provider, software dependency or other trusted part of its supply chain.
-- Organisations should assess suppliers, manage dependencies, review access and monitor third-party risk.
+### Patching
 
-### Adversarial AI
+A **patch** is an update intended to fix a software issue, including a security vulnerability.
 
-Adversarial AI refers to attempts to manipulate or exploit AI and machine-learning systems. Examples at a conceptual level include misleading model inputs and tampering with training data.
+Patching matters because attackers may exploit publicly known weaknesses in systems that have not been updated. Organisations should test and deploy updates according to risk and operational requirements.
 
-**Defensive focus:** Validate data, monitor model behaviour, protect training pipelines and assess AI systems as part of the organisation's security risk management.
+If immediate patching is not possible, temporary mitigations may include limiting access, isolating affected systems, disabling an exposed feature or increasing monitoring. These measures reduce exposure but do not replace a permanent fix.
 
-### Cryptographic Attacks
+### Important Terms
 
-- **Collision:** Two different inputs produce the same hash output. A secure hash function should make finding such pairs computationally impractical.
-- **Birthday attack:** Uses the birthday-paradox probability principle to search for a hash collision.
-- **Downgrade attack:** Causes or persuades systems to use an older or weaker protocol or security option.
+- **Threat:** Something capable of causing harm.
+- **Vulnerability:** A weakness that may be exploited.
+- **Exploit:** A method or code that takes advantage of a vulnerability.
+- **Risk:** The possibility and impact of harm when a threat acts on a vulnerability.
+- **Patch:** An update that fixes a software issue.
+- **Mitigation:** A measure that reduces risk or impact.
 
-**Defensive focus:** Use modern, approved cryptographic protocols and algorithms, disable obsolete options and keep systems updated.
+## 4. The CISSP Security Domains
 
-## 4. The Eight CISSP Security Domains
+The CISSP Common Body of Knowledge organises information-security work into eight domains. Today I focused on the first four.
 
-The CISSP framework groups broad information-security responsibilities into eight domains:
+### Domain 1 — Security and Risk Management
 
-| Domain | Name | Main responsibility |
-|---|---|---|
-| 1 | Security and Risk Management | Security goals, policies, risk, compliance, ethics and business continuity |
-| 2 | Asset Security | Classifying, handling, retaining and protecting information and other assets |
-| 3 | Security Architecture and Engineering | Designing and implementing secure systems and technical controls |
-| 4 | Communication and Network Security | Protecting networks, communications and network infrastructure |
-| 5 | Identity and Access Management (IAM) | Managing identities, authentication, authorisation and access |
-| 6 | Security Assessment and Testing | Auditing, assessing and testing security controls |
-| 7 | Security Operations | Monitoring, investigating incidents, responding and maintaining security |
-| 8 | Software Development Security | Integrating security into the software development lifecycle |
+This domain establishes the organisational foundation for security. It includes:
 
-### Examples of Domain Responsibilities
+- Security goals, policies and governance.
+- Risk identification, assessment and treatment.
+- Legal, regulatory and contractual compliance.
+- Professional ethics and security responsibilities.
+- Business continuity and disaster recovery planning.
 
-- **Domain 1:** Defining security goals and objectives, compliance and business continuity.
-- **Domain 3:** Ensuring effective security systems and processes are in place, and configuring technical controls such as firewalls.
-- **Domain 6:** Conducting security audits, collecting and analysing assessment data, and auditing user permissions as an assessment activity.
-- **Domain 7:** Investigating security alerts and incidents, monitoring activity and implementing preventive measures.
+**Example:** A healthcare organisation defines policies for protecting patient records, assesses risks to its services, and establishes procedures to maintain essential operations during a disruption.
 
-### Important Domain Distinctions
+**Analyst perspective:** Understand the organisation's policies and risk priorities, document findings clearly, and escalate risks through the correct process.
 
-- Validating employee identities and managing access are primarily **Domain 5 — IAM**.
-- Analysing user behaviour for suspicious activity is commonly part of **Domain 7 — Security Operations**.
-- Securing network communications and wireless infrastructure is primarily **Domain 4 — Communication and Network Security**.
-- Securing and classifying information assets is primarily **Domain 2 — Asset Security**.
+**Cloud connection:** Cloud governance, shared-responsibility decisions, risk assessments, compliance requirements and organisational security policies.
 
-A task can touch more than one domain. For exam questions, identify the main activity being performed: designing, managing access, auditing, monitoring or responding.
+### Domain 2 — Asset Security
 
-## 5. Applying the Domains: Short Scenarios
+This domain concerns identifying, classifying, handling and protecting information and other valuable assets throughout their lifecycle.
 
-1. An organisation defines security objectives and establishes compliance requirements. **Domain 1 — Security and Risk Management.**
-2. A security team designs a secure network architecture and implements firewall controls. **Domain 3 — Security Architecture and Engineering.**
-3. An auditor reviews whether employees have appropriate permissions for payroll records. **Domain 6 — Security Assessment and Testing** because the activity is an audit.
-4. An analyst investigates an alert about an unknown device on the internal network and follows the incident-response process. **Domain 7 — Security Operations.**
-5. An organisation verifies employee identities before granting access. **Domain 5 — Identity and Access Management.**
+Key concepts:
 
-## 6. Key Takeaways
+- **Asset ownership:** Assigning responsibility for an asset and its protection.
+- **Data classification:** Categorising information according to sensitivity and business value.
+- **Data handling:** Applying appropriate rules for storing, accessing, transmitting and sharing information.
+- **Data lifecycle:** Managing information from creation and use through storage, retention and secure disposal.
+- **Data protection:** Using appropriate safeguards based on the asset's classification and risk.
 
-- Threat actors include APTs, insiders and hacktivists, and their motivations and capabilities can differ.
-- Insider threats may be malicious, negligent or caused by a compromised account.
-- Authorisation is a central distinction between ethical security testing and unauthorised activity.
-- Social engineering targets human behaviour, while technical attacks may target passwords, cryptographic protections, networks or software.
-- Supply-chain security matters because trusted suppliers and dependencies can introduce risk.
-- Cryptographic collision attacks concern two different inputs producing the same hash; birthday attacks use probability to search for collisions; downgrade attacks weaken negotiated security.
-- The eight CISSP domains provide a framework for understanding and organising security responsibilities.
-- Security Assessment and Testing focuses on evaluating controls; Security Operations focuses on monitoring, investigating and responding.
-- A security analyst needs to understand both technical controls and the organisational processes that support them.
+**Example:** A university may classify student records as sensitive, restrict access to authorised staff, protect stored and transmitted records, and dispose of records according to retention requirements.
+
+**Analyst perspective:** Identify what information is affected by an incident, determine its sensitivity and ownership, and ensure that handling follows policy.
+
+**Cloud connection:** Protecting objects in Amazon S3, applying suitable access permissions and encryption, classifying stored information, and enforcing retention and deletion policies.
+
+### Domain 3 — Security Architecture and Engineering
+
+This domain focuses on designing, building and maintaining systems with security incorporated into their architecture.
+
+Key concepts:
+
+- **Security by design:** Considering security from the beginning rather than adding it only after a system is built.
+- **Defence in depth:** Using multiple layers of protection so that one failed control does not expose the entire system.
+- **Firewalls:** Enforcing rules about permitted and blocked network traffic.
+- **Encryption:** Protecting information by making it unreadable to unauthorised parties without the appropriate key.
+- **Secure configuration:** Reducing unnecessary services, permissions and exposure.
+- **Security controls:** Combining technical and architectural safeguards to reduce risk.
+
+**Example:** An organisation protects an application using network restrictions, authentication, encryption, secure configuration and monitoring rather than relying on a single firewall.
+
+**Analyst perspective:** Understand how controls are intended to work together, review configurations and help identify gaps in the system's security design.
+
+**Cloud connection:** Secure cloud architecture, network security groups, encryption services, hardened virtual machines and layered controls around cloud workloads.
+
+### Domain 4 — Communication and Network Security
+
+This domain focuses on protecting networks, communication channels and the information transmitted through them.
+
+Key concepts:
+
+- **Network segmentation:** Dividing a network into separate sections to limit unnecessary communication and reduce the spread of incidents.
+- **VPN:** A virtual private network that creates a protected communication channel over another network.
+- **Wireless security:** Protecting Wi-Fi networks through appropriate authentication, encryption and configuration.
+- **Network monitoring:** Observing network activity to identify suspicious or abnormal behaviour.
+- **IDS:** An intrusion detection system that identifies and alerts on potentially malicious activity.
+- **IPS:** An intrusion prevention system that can take action to block or prevent detected activity.
+- **Secure communication:** Protecting data as it travels between systems.
+
+**Example:** A company separates guest Wi-Fi from internal business systems so that visitors do not have direct access to sensitive corporate resources.
+
+**Analyst perspective:** Investigate unusual network traffic, review relevant alerts and logs, and understand whether communication paths expose sensitive systems.
+
+**Cloud connection:** Amazon VPC, subnets, route tables, security groups, network access control lists, VPN connectivity and cloud network monitoring.
+
+## 5. Understanding the Eight Domains Together
+
+Although today's focus was on Domains 1–4, the full CISSP framework contains eight domains:
+
+1. Security and Risk Management
+2. Asset Security
+3. Security Architecture and Engineering
+4. Communication and Network Security
+5. Identity and Access Management
+6. Security Assessment and Testing
+7. Security Operations
+8. Software Development Security
+
+A real security task can involve several domains. For example, protecting a sensitive cloud application may require risk decisions (Domain 1), data classification (Domain 2), secure architecture (Domain 3), network protection (Domain 4), access management (Domain 5), testing (Domain 6), monitoring and incident response (Domain 7), and secure coding practices (Domain 8).
+
+## 6. Practical Domain Recognition
+
+- Defining security goals, policies and compliance requirements: **Domain 1**.
+- Classifying sensitive information and deciding how it should be handled: **Domain 2**.
+- Designing secure systems or configuring a firewall as an engineering control: **Domain 3**.
+- Protecting network communications and wireless infrastructure: **Domain 4**.
+- Validating employee identities and managing permissions: **Domain 5**.
+- Conducting security audits and assessing controls: **Domain 6**.
+- Investigating an unknown-device alert and responding to an incident: **Domain 7**.
+- Integrating security into the software development lifecycle: **Domain 8**.
+
+For scenario-based questions, focus on the main activity: managing risk, protecting assets, engineering controls, securing communications, managing identities, testing controls, operating security or developing secure software.
+
+## 7. Cloud Security Connections
+
+The concepts studied today map directly to cloud security responsibilities:
+
+- **IAM:** Controls who can access cloud resources and what actions they can perform.
+- **VPC:** Provides an isolated cloud network environment where network access can be structured and restricted.
+- **CloudTrail:** Records account activity and API events in AWS, supporting auditing and investigations.
+- **GuardDuty:** Helps detect potentially suspicious activity and threats in an AWS environment.
+- **S3:** Stores objects and data; access permissions, encryption, logging and data-protection settings are important.
+- **Patching:** Cloud-hosted operating systems and applications still require vulnerability assessment and timely updates. Using cloud services does not automatically remove the customer's security responsibilities.
+
+## 8. Key Takeaways
+
+- Historical incidents such as Brain, Morris worm, LoveLetter and Equifax show how malware, human manipulation and unpatched weaknesses can affect organisations.
+- Understanding previous attacks helps analysts recognise patterns and strengthen defensive measures.
+- Social engineering targets people and trusted processes, so verification and awareness are important security controls.
+- Vulnerability management is continuous: identify, assess, prioritise, remediate, verify and monitor.
+- Patching reduces exposure to known software weaknesses, while temporary mitigations can help when an immediate fix is not possible.
+- CISSP Domains 1–4 cover security governance and risk, information assets, secure system engineering, and network and communication protection.
+- Cloud environments still require careful identity, data, network, logging and vulnerability management.
+- Effective security combines people, processes, technology and continuous improvement.
 
 ## Reflection
 
-Today's learning connected threat actors and attack concepts with the security responsibilities used to protect an organisation. Recognising the type of threat is important, but it is equally important to know which security function should assess, prevent, investigate or respond to it.
+Today's learning showed that cybersecurity is not limited to stopping malware or configuring technical tools. It also involves understanding people, protecting valuable information, managing vulnerabilities, designing secure systems and keeping communications safe. Historical incidents provide lessons, while security frameworks help organise the work needed to protect modern organisations and cloud environments.
 
-**Core principle:** Understand the threat, confirm authorisation, apply the right security control and follow the organisation's security process.
+**Core principle:** Know the assets, understand the threats and vulnerabilities, prioritise risk, apply layered controls and verify that protections are working.
