@@ -2,11 +2,11 @@
 
 **Date:** 2026-12-30  
 **Learning area:** Cybersecurity Fundamentals  
-**Focus:** Historical cyberattacks, social engineering, vulnerability management, and CISSP Security Domains 1–4
+**Focus:** Historical cyberattacks, social engineering, vulnerability management, and all eight CISSP Security Domains
 
 ## Learning Overview
 
-Today I explored how cybersecurity attacks have evolved, why historical incidents still matter, how social engineering targets people, and how organisations manage vulnerabilities. I also studied the first four CISSP security domains and connected their responsibilities to practical security work and cloud environments.
+Today I explored how cybersecurity attacks have evolved, why historical incidents still matter, how social engineering targets people, and how organisations manage vulnerabilities. I completed all eight CISSP security domains, reviewed their responsibilities through practical scenarios, and connected the framework to cloud security.
 
 ## 1. Why Historical Cyberattacks Matter
 
@@ -115,7 +115,7 @@ If immediate patching is not possible, temporary mitigations may include limitin
 
 ## 4. The CISSP Security Domains
 
-The CISSP Common Body of Knowledge organises information-security work into eight domains. Today I focused on the first four.
+The CISSP Common Body of Knowledge organises information-security work into eight domains. I completed all eight domains and reviewed how each contributes to protecting an organisation.
 
 ### Domain 1 — Security and Risk Management
 
@@ -190,9 +190,80 @@ Key concepts:
 
 **Cloud connection:** Amazon VPC, subnets, route tables, security groups, network access control lists, VPN connectivity and cloud network monitoring.
 
-## 5. Understanding the Eight Domains Together
+## 5. Domain 5 — Identity and Access Management (IAM)
 
-Although today's focus was on Domains 1–4, the full CISSP framework contains eight domains:
+This domain focuses on ensuring that the right individuals and systems receive the appropriate access to resources, for the right reasons and for an appropriate period.
+
+Key concepts:
+
+- **Identification:** A user or system claims an identity.
+- **Authentication:** The identity is verified, for example with a password or multi-factor authentication.
+- **Authorisation:** The system determines what an authenticated identity is allowed to do.
+- **Least privilege:** Grant only the permissions needed to perform a task.
+- **Access review:** Regularly check whether permissions remain appropriate.
+
+**Example:** Before an employee can access payroll records, the organisation verifies their identity and checks that their role is authorised to access the information.
+
+**Analyst perspective:** Review access alerts and permission assignments, investigate unusual sign-ins, and identify excessive or inappropriate privileges.
+
+**Cloud connection:** AWS IAM users, roles, policies, permission boundaries and multi-factor authentication.
+
+## 6. Domain 6 — Security Assessment and Testing
+
+This domain evaluates whether security controls are correctly designed, implemented and operating effectively. It includes assessments, audits and testing.
+
+Key concepts:
+
+- **Security audit:** Reviews systems, processes or permissions against requirements and policies.
+- **Security assessment:** Identifies weaknesses and evaluates the effectiveness of controls.
+- **Testing:** Checks whether safeguards work as intended.
+- **Evidence and reporting:** Records findings clearly so that issues can be prioritised and addressed.
+
+**Example:** A supervisor asks an auditor to review user permissions for payroll data and determine whether unauthorised employees have access. The main activity is auditing controls, so this is Domain 6, even though the payroll information itself is an asset.
+
+**Analyst perspective:** Collect reliable evidence, document findings, distinguish confirmed issues from assumptions and communicate remediation recommendations.
+
+**Cloud connection:** Reviewing cloud configurations and permissions, assessing security controls, and conducting authorised vulnerability assessments and compliance audits.
+
+## 7. Domain 7 — Security Operations
+
+This domain covers the ongoing activities required to operate and maintain an organisation's security, including monitoring, investigating alerts, responding to incidents and applying preventive measures.
+
+Key concepts:
+
+- **Monitoring:** Observing systems, networks and security events for unusual activity.
+- **Alert investigation:** Examining an alert to determine whether it represents a real security issue.
+- **Incident response:** Following defined procedures to handle and recover from security incidents.
+- **Preventive measures:** Applying appropriate controls to reduce the chance of similar incidents.
+- **Documentation:** Recording actions, evidence and outcomes.
+
+**Example:** An analyst investigates an alert about an unknown device connected to the internal network and then follows company policies to implement preventive measures. This is Domain 7 because the main work is operational investigation and response.
+
+**Analyst perspective:** Validate alerts, correlate relevant logs, follow escalation procedures, preserve evidence and document the investigation.
+
+**Cloud connection:** Monitoring cloud activity and logs, investigating alerts, and using services such as AWS CloudTrail and GuardDuty as part of a broader security-operations process.
+
+## 8. Domain 8 — Software Development Security
+
+This domain focuses on integrating security into the software development lifecycle so that applications are designed, built, tested and maintained securely.
+
+Key concepts:
+
+- **Secure development practices:** Consider security requirements throughout development.
+- **Code review:** Examine code for defects and security weaknesses.
+- **Security testing:** Test applications for vulnerabilities before and after release.
+- **Dependency management:** Keep third-party libraries and components under review and updated.
+- **Secure maintenance:** Address reported vulnerabilities and update applications over time.
+
+**Example:** A development team reviews code, checks third-party dependencies and performs security testing before releasing an application.
+
+**Analyst perspective:** Work with developers to communicate security findings, understand application risks and support remediation throughout the development lifecycle.
+
+**Cloud connection:** Secure application deployment, protecting development pipelines and secrets, scanning dependencies, and applying DevSecOps practices.
+
+## 9. Understanding the Eight Domains Together
+
+The eight CISSP domains are:
 
 1. Security and Risk Management
 2. Asset Security
@@ -205,7 +276,7 @@ Although today's focus was on Domains 1–4, the full CISSP framework contains e
 
 A real security task can involve several domains. For example, protecting a sensitive cloud application may require risk decisions (Domain 1), data classification (Domain 2), secure architecture (Domain 3), network protection (Domain 4), access management (Domain 5), testing (Domain 6), monitoring and incident response (Domain 7), and secure coding practices (Domain 8).
 
-## 6. Practical Domain Recognition
+## 10. Practical Domain Recognition
 
 - Defining security goals, policies and compliance requirements: **Domain 1**.
 - Classifying sensitive information and deciding how it should be handled: **Domain 2**.
@@ -218,7 +289,7 @@ A real security task can involve several domains. For example, protecting a sens
 
 For scenario-based questions, focus on the main activity: managing risk, protecting assets, engineering controls, securing communications, managing identities, testing controls, operating security or developing secure software.
 
-## 7. Cloud Security Connections
+## 11. Cloud Security Connections
 
 The concepts studied today map directly to cloud security responsibilities:
 
@@ -229,19 +300,19 @@ The concepts studied today map directly to cloud security responsibilities:
 - **S3:** Stores objects and data; access permissions, encryption, logging and data-protection settings are important.
 - **Patching:** Cloud-hosted operating systems and applications still require vulnerability assessment and timely updates. Using cloud services does not automatically remove the customer's security responsibilities.
 
-## 8. Key Takeaways
+## 12. Key Takeaways
 
 - Historical incidents such as Brain, Morris worm, LoveLetter and Equifax show how malware, human manipulation and unpatched weaknesses can affect organisations.
 - Understanding previous attacks helps analysts recognise patterns and strengthen defensive measures.
 - Social engineering targets people and trusted processes, so verification and awareness are important security controls.
 - Vulnerability management is continuous: identify, assess, prioritise, remediate, verify and monitor.
 - Patching reduces exposure to known software weaknesses, while temporary mitigations can help when an immediate fix is not possible.
-- CISSP Domains 1–4 cover security governance and risk, information assets, secure system engineering, and network and communication protection.
+- All eight CISSP domains cover security governance and risk, asset protection, secure architecture, network security, identity and access, assessment and testing, security operations, and secure software development.
 - Cloud environments still require careful identity, data, network, logging and vulnerability management.
 - Effective security combines people, processes, technology and continuous improvement.
 
 ## Reflection
 
-Today's learning showed that cybersecurity is not limited to stopping malware or configuring technical tools. It also involves understanding people, protecting valuable information, managing vulnerabilities, designing secure systems and keeping communications safe. Historical incidents provide lessons, while security frameworks help organise the work needed to protect modern organisations and cloud environments.
+Today's learning showed that cybersecurity is not limited to stopping malware or configuring technical tools. It involves understanding people, protecting valuable information, managing vulnerabilities, designing secure systems, protecting communications, managing identities, testing controls, operating security and developing secure software. Historical incidents provide lessons, while the eight CISSP domains organise the broad responsibilities needed to protect modern organisations and cloud environments.
 
 **Core principle:** Know the assets, understand the threats and vulnerabilities, prioritise risk, apply layered controls and verify that protections are working.
