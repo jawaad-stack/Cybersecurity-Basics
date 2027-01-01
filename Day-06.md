@@ -2,7 +2,7 @@
 
 **Date:** 1 January 2027  
 **Learning area:** Google Cybersecurity Professional Certificate — Module 3  
-**Status:** In progress  
+**Status:** Completed  
 **Focus covered so far:** Security frameworks, security controls, CIA Triad, NIST Cybersecurity Framework, compliance, and major security regulations and standards.
 
 > **Note:** These are the topics studied so far on Day 06. This document is a work in progress and will be expanded as the remaining lessons are completed.
@@ -362,7 +362,7 @@ These were suggested as additional topics to explore:
 
 ## Learning Status
 
-**Day 06 is still in progress.** This file records the material covered so far. More sections will be added after the remaining lessons are studied.
+**Day 06 is completed.** This file records the material covered so far. More sections will be added after the remaining lessons are studied.
 
 
 ---
@@ -811,7 +811,7 @@ The following material has now been covered and recorded:
 - PII, SPII, PHI, and HIPAA-related responsibilities.
 - Scenario-based decisions involving ransomware, exposed patient files, and suspicious employee data transfers.
 
-**Day 06 remains in progress.** Add subsequent lessons and scenarios to this same file as the learning continues. Do not mark the day complete until the user confirms the day's learning is finished.
+**Day 06 is completed.** The user has confirmed that Day 06 is complete. No further lessons are pending for this learning day.
 
 
 ---
@@ -975,4 +975,4 @@ Today's additional learning after the previous GitHub update covered:
 - The section wrap-up on frameworks, controls, CIA Triad, NIST CSF, and security ethics.
 - The next course section: common security analyst tools and programming languages.
 
-**Day 06 status: In progress.** Today's learning session has ended, but keep this file open for any further Day 06 material the user studies.
+**Day 06 status: Completed.** Today's learning session has ended, but keep this file open for any further Day 06 material the user studies.
