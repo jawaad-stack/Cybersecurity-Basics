@@ -812,3 +812,167 @@ The following material has now been covered and recorded:
 - Scenario-based decisions involving ransomware, exposed patient files, and suspicious employee data transfers.
 
 **Day 06 remains in progress.** Add subsequent lessons and scenarios to this same file as the learning continues. Do not mark the day complete until the user confirms the day's learning is finished.
+
+
+---
+
+## 15. Interview: Holly, Cloud Security Architect at Google Cloud
+
+This interview explored career development in cybersecurity and the importance of ethical decision-making.
+
+### 15.1 Career journey and certifications
+
+Holly described a career path that moved through several industries and roles:
+
+- She worked while studying, including selling hosiery.
+- She later entered banking and telecommunications.
+- She then worked for a security vendor and developed security knowledge.
+- Her technical career included database administration before moving into cybersecurity.
+- She eventually became a Cloud Security Architect at Google Cloud.
+
+**Key lesson:** A cybersecurity career does not have to begin with a cybersecurity job. Experience from other technical roles and industries can provide a route into the field.
+
+Holly explained that certifications helped her build credibility with potential employers when she did not yet have direct cybersecurity experience.
+
+Certifications can demonstrate structured knowledge and commitment, but they should be supported by practical experience and hands-on projects.
+
+### 15.2 Ethics as the foundation of cybersecurity
+
+Holly described ethics as central to cybersecurity. Unethical behaviour can begin with seemingly small shortcuts, laziness, or failure to consider consequences.
+
+Examples she highlighted include:
+
+- Sharing passwords.
+- Disclosing private information.
+- Accessing systems or records for personal reasons.
+- Looking up information about friends or celebrities without a legitimate work purpose.
+
+Having technical access does not mean that personal browsing or curiosity is authorised.
+
+### 15.3 An ethical dilemma involving a senior manager
+
+Holly described a difficult situation shortly after the September 11 attacks. A very senior manager asked her to query a telecommunications database containing people's text messages using keywords related to the attacks. The request was not supported by written authorisation or a court order.
+
+Holly felt uncomfortable and asked for the request and its authority to be documented. The manager then found someone else to perform the query.
+
+The lessons from this example are:
+
+- A senior job title does not automatically grant authority for every action.
+- Sensitive personal information must be handled according to approved legal and organisational processes.
+- Requests involving private data should have a legitimate purpose and appropriate authorisation.
+- Asking for documentation is a responsible professional step.
+- Ethical decisions should consider the possible consequences for individuals and the organisation.
+
+### 15.4 Questions to ask before taking an action
+
+Before accessing or disclosing sensitive information, consider:
+
+1. Am I authorised to do this?
+2. Is there a legitimate work-related purpose?
+3. Does this follow organisational policy and applicable law?
+4. Could this expose someone's private information?
+5. Can I explain and document the decision appropriately?
+
+### 15.5 Career terminology
+
+| Term | Meaning |
+|---|---|
+| DBA | Database Administrator; a professional who manages and maintains databases. |
+| Cloud Security Architect | A professional who designs security approaches and architectures for cloud environments. |
+| Authorisation | Formal permission to access information or perform an action. |
+| Professional ethics | Principles guiding responsible behaviour in a profession. |
+
+**Career takeaway:** Cybersecurity professionals protect organisations, customers, users, and the wider industry. Technical knowledge matters, but trust, responsibility, and ethical judgement are equally important.
+
+---
+
+## 16. Additional Scenario-Based Questions
+
+### 16.1 Unsecured patient information in a public area
+
+**Scenario:** An employee trained to handle PII and SPII leaves confidential patient information unlocked in a public area.
+
+**Correct answers:**
+- Laws.
+- Confidentiality.
+- Privacy protections.
+
+**Why:**
+- **Laws:** Leaving patient information unsecured may violate applicable legal or regulatory requirements.
+- **Confidentiality:** Confidential information must not be exposed to unauthorised people.
+- **Privacy protections:** Personal and sensitive information must be safeguarded against unauthorised access or disclosure.
+- **Remaining unbiased** is not the issue in this scenario; it concerns fair and objective decision-making.
+
+### 16.2 Data breach with unverified hacktivist claims
+
+**Scenario:** A US-based utility company suffers a data breach. Several hacktivist groups claim responsibility, but there is no evidence verifying their claims.
+
+**Correct answer:** Improve the company's defences to help prevent future attacks.
+
+**Why:**
+- Claims of responsibility should not be treated as proof without supporting evidence.
+- Targeting or attacking a suspected group would be retaliation, not an appropriate defensive response.
+- Retaliation can affect innocent parties, escalate the incident, and create legal consequences.
+- The organisation should investigate through authorised incident-response procedures, rely on evidence, and strengthen its security controls.
+
+**Remember:** Do not retaliate based on unverified claims. Prioritise evidence-based investigation and defensive improvement.
+
+### 16.3 Primary purposes of security frameworks — knowledge check
+
+**Question:** What are some primary purposes of security frameworks? Select three.
+
+**Correct answers:**
+1. Protecting PII data.
+2. Managing organisational risks.
+3. Aligning security with business goals.
+
+**Incorrect option:** Safeguarding specific individuals.
+
+**Explanation:** Frameworks provide structured guidance to protect sensitive information, identify and manage organisational risks, and ensure security activities support business objectives.
+
+---
+
+## 17. Section Wrap-up: Assessing and Managing Risks
+
+The course wrap-up reviewed the key areas covered in this section:
+
+1. **Security frameworks and controls:** How organisations develop processes and procedures to protect organisations and the people they serve.
+2. **Core framework components:** Identifying security goals and establishing guidelines to achieve those goals.
+3. **Risk-management concepts:** The CIA Triad and NIST Cybersecurity Framework (NIST CSF), and how they help organisations manage risk.
+4. **Security ethics:** Ethical issues and professional responsibilities involving confidentiality, privacy protections, and laws.
+
+The next course section introduces common tools and programming languages used by security analysts to help protect organisational operations.
+
+### Final revision: important distinctions
+
+| Concept | What it does |
+|---|---|
+| Security framework | Provides structure and guidance for managing security. |
+| Security control | Acts as a safeguard to reduce a specific risk. |
+| CIA Triad | Describes confidentiality, integrity, and availability objectives. |
+| NIST CSF | Provides guidance for managing cybersecurity risk. |
+| Compliance | Means adhering to applicable internal and external requirements. |
+| Security ethics | Guides responsible and professional decisions. |
+| Confidentiality | Protects information from unauthorised disclosure. |
+| Privacy protections | Safeguard personal information from unauthorised use. |
+| Laws | Establish legally enforceable obligations. |
+
+**Section takeaway:** Frameworks guide the security programme, controls put protections into practice, compliance addresses applicable requirements, and ethics guides how security professionals make decisions.
+
+---
+
+## 18. Day 06 — Today's Learning Summary
+
+Today's additional learning after the previous GitHub update covered:
+
+- PII and SPII handling scenarios and the ethical principles of laws, confidentiality, and privacy protections.
+- Responding ethically to a data breach when hacktivist groups make unverified claims.
+- Holly's cybersecurity career journey and the value and limits of certifications.
+- Common unethical behaviours, including password sharing, disclosing private information, and accessing systems for personal curiosity.
+- A real-world ethical dilemma involving a senior manager's undocumented request to query private telecommunications data.
+- The importance of authorisation, documentation, privacy, and considering consequences.
+- Two additional scenario-based knowledge checks.
+- The section wrap-up on frameworks, controls, CIA Triad, NIST CSF, and security ethics.
+- The next course section: common security analyst tools and programming languages.
+
+**Day 06 status: In progress.** Today's learning session has ended, but keep this file open for any further Day 06 material the user studies.
