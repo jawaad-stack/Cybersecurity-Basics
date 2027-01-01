@@ -363,3 +363,452 @@ These were suggested as additional topics to explore:
 ## Learning Status
 
 **Day 06 is still in progress.** This file records the material covered so far. More sections will be added after the remaining lessons are studied.
+
+
+---
+
+## 10. Protecting Personally Identifiable Information (PII)
+
+This lesson explains why organisations must protect personal information, how privacy laws and regulations affect cybersecurity work, and what can happen when organisations fail to meet their obligations.
+
+### 10.1 What is PII?
+
+**PII** stands for **Personally Identifiable Information**. It is information that can identify a particular person, either directly or when combined with other information.
+
+Examples include:
+
+- Full name.
+- Home address.
+- Phone number.
+- Email address.
+- National identity number.
+- Passport number.
+- Bank account details.
+- Certain medical records.
+
+Not all personal information has the same sensitivity. A name may be less sensitive than banking information or an identity number.
+
+### 10.2 Handle personal information deliberately
+
+When collecting PII on behalf of another person, organisations should be deliberate about how it is handled and stored. They should understand:
+
+- Why the information is being collected.
+- What information is actually needed.
+- How it will be protected.
+- Who is allowed to access it.
+- Where it is stored at all times.
+
+Personal information may be stored in an internal database, a cloud service, or with a third-party service provider. If an organisation does not know where its sensitive information is stored, protecting it becomes more difficult.
+
+### 10.3 Understand legal and regulatory obligations
+
+Depending on the organisation's role, the type of information handled, and the relevant jurisdiction, it may need to comply with particular laws, regulations, or standards.
+
+Examples:
+
+- Healthcare organisations may have obligations for patient records.
+- Organisations processing payment-card information may need to follow PCI DSS.
+- Cloud companies handling personal information may have obligations under applicable data-protection laws.
+
+### 10.4 Possible consequences of mishandling PII
+
+The lesson identifies three possible consequences when an organisation fails to meet its obligations:
+
+1. **Government regulatory attention:** A regulator may investigate the organisation's data-handling practices and whether it followed applicable requirements.
+2. **Customer inquiries and loss of trust:** Consumers, customers, and business partners may ask what happened to their information, where it is stored, and who accessed it. This can affect customer relationships.
+3. **Legal action:** People affected by cybersecurity incidents may take legal action if they believe their information was mishandled or their rights were violated.
+
+These are possible consequences, not automatic outcomes of every data breach. Actual consequences depend on the circumstances and applicable law.
+
+### 10.5 Jurisdiction and staying up to date
+
+Privacy laws are not identical everywhere. Countries, states, and other jurisdictions may have different requirements.
+
+A **jurisdiction** is the geographical or legal area in which a particular authority or set of laws has power.
+
+The speaker recommends consulting relevant official government websites to stay up to date about laws, regulations, and compliance requirements.
+
+### 10.6 Why legal counsel matters
+
+A cybersecurity professional should be aware that privacy laws exist, but should not assume they can independently interpret every legal requirement.
+
+**Legal counsel** means a qualified legal professional who provides legal advice. For questions about a specific law in a particular jurisdiction, an organisation should seek advice from legal counsel familiar with that jurisdiction.
+
+A security analyst can identify where data is stored, review access controls, identify technical risks, and report potential compliance issues. Determining precise legal obligations may require a legal professional.
+
+### 10.7 Connection to cloud security
+
+If an organisation stores customer PII in AWS or another cloud platform, a cloud security professional should consider:
+
+- **Data discovery:** Where is personal information stored?
+- **Data classification:** How sensitive is the information?
+- **Access control:** Who is authorised to access it?
+- **Encryption:** Is information protected when stored and transmitted?
+- **Monitoring:** Can suspicious access be detected?
+- **Compliance:** Are applicable legal and regulatory requirements being addressed?
+
+### 10.8 Key terminology
+
+| Term | Meaning |
+|---|---|
+| PII | Personally Identifiable Information |
+| Regulation | Rules established by an authorised regulatory body |
+| Compliance | Following applicable laws, regulations, and standards |
+| Jurisdiction | The geographical or legal area where laws or authorities apply |
+| Legal counsel | A qualified legal professional who provides legal advice |
+| Data breach | An incident involving unauthorised access, disclosure, alteration, or loss of information |
+
+**Key takeaway:** An organisation's responsibility does not end after collecting personal information. It must understand what information it holds, where it is stored, who can access it, and what legal obligations apply.
+
+---
+
+## 11. Ethics in Cybersecurity
+
+This module shifts the focus from protecting systems and information to understanding how cybersecurity professionals should behave while performing their work.
+
+### 11.1 What are security ethics?
+
+**Security ethics** are guidelines for making appropriate decisions as a security professional. They help professionals understand what is right and wrong when performing their duties.
+
+Security professionals may have greater access privileges than other employees. They must respect that privilege and act ethically.
+
+A central principle is:
+
+> Just because you can do something technically does not mean you should do it.
+
+Technical capability, authorisation, and ethics are different:
+
+- **Technical capability:** What you are able to do.
+- **Authorisation:** What you have permission to do.
+- **Ethics:** What you should responsibly do.
+
+### 11.2 Remain unbiased when investigating a friend
+
+Imagine an entry-level security analyst receives a high-risk alert and discovers that data has been transferred without authorisation. The investigation identifies a friend from work as the person who made the transfer.
+
+The analyst may feel tempted to protect the friend. However, their professional responsibility is to:
+
+- Remain unbiased.
+- Maintain security and confidentiality.
+- Follow organisational policies and procedures.
+- Report findings through the appropriate channels.
+- Avoid hiding or manipulating evidence.
+
+Personal relationships must not influence professional security decisions. The analyst's responsibility is to protect the organisation and handle evidence fairly.
+
+### 11.3 Never abuse privileged access
+
+Imagine an analyst has access to a payroll system and discovers that their permissions would technically allow them to change their own salary.
+
+They must not do so. Access to a system does not provide legitimate authorisation to use it for personal benefit. This would be an abuse of privileged access.
+
+### 11.4 Three ethical principles introduced in the lesson
+
+The lesson identifies three important principles:
+
+1. Confidentiality.
+2. Privacy protections.
+3. Laws.
+
+#### A. Confidentiality
+
+**Confidentiality** means protecting sensitive or private information and ensuring that it is not disclosed to unauthorised people.
+
+Cybersecurity professionals may encounter:
+
+- PII.
+- Proprietary company information.
+- Financial records.
+- Employee information.
+- Customer information.
+- Business secrets.
+
+They have an ethical duty to keep this information confidential and safe.
+
+**Example: Giving a coworker unauthorised access**
+
+A coworker asks for access to a computer system. Instead of following the official access-request process, an analyst directly grants access.
+
+This is unethical because the analyst has bypassed documented access-control procedures, even if the intention was to help.
+
+Possible consequences include:
+
+- Reprimand or disciplinary action.
+- Damage to professional reputation.
+- Legal repercussions, depending on the circumstances.
+
+**Lesson:** Never bypass official access-control procedures simply to help someone.
+
+#### B. Privacy protections
+
+**Privacy protection** means safeguarding personal information from unauthorised use.
+
+Confidentiality and privacy are related but not identical:
+
+| Confidentiality | Privacy |
+|---|---|
+| Focuses on preventing unauthorised disclosure of information. | Focuses on appropriate handling and use of personal information. |
+| Protects sensitive information. | Protects individuals' personal information and interests. |
+| Example: Not sharing a confidential password. | Example: Not sharing an employee's personal phone number without proper authorisation. |
+
+**Example: A manager requests an employee's home phone number**
+
+A manager sends a personal email after hours requesting a colleague's home phone number. The manager says they cannot currently access the employee database but need to contact the colleague urgently.
+
+If company policy says employee information must remain in a secure database and must not be accessed or shared through other channels, the analyst should not bypass that procedure.
+
+The appropriate response is to direct the manager to the approved process for obtaining the information.
+
+A manager's higher job title does not automatically make an action authorised.
+
+#### C. Laws
+
+**Laws** are rules recognised by a community and enforced by a governing entity.
+
+Cybersecurity professionals must understand and follow applicable laws when handling information and protecting systems. Unlike general ethical guidelines, laws can carry formal legal consequences when violated.
+
+**Example: Hospital files left unattended**
+
+A hospital employee has been trained to handle PII and SPII. The employee leaves confidential patient files unattended on a desk instead of locking them in the designated secure area. When the employee returns, the files are missing.
+
+The employee failed to follow required security procedures. This may result in:
+
+- A breach of organisational security policies.
+- A violation of applicable compliance requirements.
+- Regulatory consequences.
+- Legal consequences, depending on the applicable law and circumstances.
+
+Negligence can create serious security and legal problems even when there was no intention to cause harm.
+
+### 11.5 PII and SPII
+
+| Term | Full form | Meaning and examples |
+|---|---|---|
+| PII | Personally Identifiable Information | Information that can identify a person, such as a name, phone number, email address, or home address. |
+| SPII | Sensitive Personally Identifiable Information | A course term for particularly sensitive identifying information requiring stricter handling, such as national identity numbers, financial account details, medical records, or certain biometric information. |
+
+The exact classification and legal treatment of sensitive personal information depend on the applicable policy and jurisdiction. **SPII is not a universal legal classification**; other laws and organisations may use terms such as sensitive personal data or sensitive personal information.
+
+### 11.6 Why continuous learning matters
+
+Technology is constantly evolving, and attackers' tactics and techniques evolve too. Security professionals must:
+
+- Continue learning about new technologies.
+- Understand emerging security risks.
+- Think critically before responding to incidents.
+- Follow updated organisational policies.
+- Maintain professional ethics.
+- Apply appropriate processes and procedures.
+
+**Key takeaway:** Technical skills help identify vulnerabilities; ethics helps professionals use those skills responsibly.
+
+---
+
+## 12. Ethical Concerns, Counterattacks, and Professional Responsibilities
+
+This lesson explores whether an organisation that experiences a cyberattack should attack the attacker in return.
+
+The central distinction is that **defending your organisation and retaliating against an attacker are two different things**.
+
+### 12.1 What is a counterattack?
+
+A **counterattack** in this context means attempting to retaliate against someone who launched a cyberattack.
+
+Defensive activities include:
+
+- Investigating the incident.
+- Blocking malicious activity.
+- Securing affected systems.
+- Preserving evidence.
+- Reporting the incident to appropriate authorities.
+
+Attempting to break into the suspected attacker's computer to damage it or retrieve information is retaliation, not ordinary defence.
+
+| Defence | Retaliation |
+|---|---|
+| Protect your own systems. | Attempt to attack another system. |
+| Block malicious activity. | Try to damage an attacker's infrastructure. |
+| Restore affected systems. | Attempt unauthorised access to another system. |
+| Preserve evidence and report the incident. | Take matters into your own hands. |
+
+Being attacked does not automatically give an organisation permission to attack another system.
+
+### 12.2 United States perspective discussed in the reading
+
+The reading discusses two US laws:
+
+**A. Computer Fraud and Abuse Act (CFAA) of 1986**
+
+The CFAA is a US federal law addressing certain computer-related offences, including various forms of unauthorised access to protected computers.
+
+A person or organisation should not assume it has permission to access someone else's computer simply because that system is believed to belong to an attacker.
+
+**B. Cybersecurity Information Sharing Act (CISA) of 2015**
+
+The 2015 CISA concerns sharing cybersecurity threat information between organisations and the government. It facilitates the sharing of cyber-threat indicators and defensive information.
+
+**Important clarification:** The 2015 Information Sharing Act is not itself a general prohibition on counterattacks. The CFAA and other applicable laws are more directly relevant to unauthorised access and retaliatory hacking.
+
+The course reading describes counterattacks in the US as vigilantism and warns that they can lead to escalation, further damage, and international implications.
+
+### 12.3 What is vigilantism?
+
+A **vigilante** is someone who takes it upon themselves to enforce justice or stop a crime without the authority of law enforcement.
+
+In cybersecurity, independently attacking someone believed to be responsible for an incident can be cyber vigilantism.
+
+### 12.4 Why counterattacks can be dangerous
+
+- **Wrong identification:** The apparent attack source may be an innocent person's compromised computer.
+- **Escalation:** Retaliation may make the incident worse.
+- **Collateral damage:** Other innocent systems or people may be affected.
+- **Legal consequences:** The organisation may itself violate laws.
+- **International consequences:** An incident involving a state-sponsored group may create serious diplomatic or international problems.
+
+### 12.5 What is a hacktivist?
+
+A **hacktivist** is a person who uses hacking to pursue a political or social goal, such as promoting social change or civil disobedience.
+
+The word combines “hacker” and “activist”. A hacktivist's motivation is generally political or social rather than purely financial.
+
+### 12.6 International perspective and the Tallinn Manual
+
+The reading refers to international discussions about countermeasures and lists four conditions:
+
+1. The response should affect only the party responsible for the original attack.
+2. It should communicate that the initial attacker must stop.
+3. It should not escalate the situation.
+4. Its effects should be reversible.
+
+Organisations generally avoid counterattacks because it can be difficult to establish who is responsible, whether a response is lawful, whether innocent parties could be affected, whether escalation could occur, and whether effects can be reversed.
+
+**Important legal clarification:** The International Court of Justice (ICJ) does not give private individuals or companies general permission to hack back. International law on countermeasures primarily concerns state-to-state responsibility and has specific requirements.
+
+The **Tallinn Manual** is an expert analysis of how international law applies to cyber operations. It is not itself binding law. The reading recommends it as an additional source: [Tallinn Manual — NATO CCDCOE](https://ccdcoe.org/research/tallinn-manual/).
+
+**Practical lesson:** Cybersecurity professionals should focus on authorised defence, incident response, and reporting rather than retaliation.
+
+### 12.7 Ethical principles and professional responsibilities
+
+The reading revisits confidentiality, privacy protection, and laws.
+
+**Confidentiality:** Only authorised users should access specific assets or data. Professionals must respect privacy and safeguard private information.
+
+**Privacy protection:** Personal information must be protected from unauthorised use. PII and SPII can cause harm if stolen.
+
+The reading identifies four responsibilities for security professionals:
+
+- Secure private information.
+- Identify security vulnerabilities.
+- Manage organisational risks.
+- Align security with business goals.
+
+**Align security with business goals** means ensuring that security activities support the organisation's objectives. For example, an online bank needs to protect customer accounts while allowing legitimate customers to access banking services.
+
+The reading also identifies important professional behaviours:
+
+| Behaviour | What it means |
+|---|---|
+| Remain unbiased | Do not let personal relationships or interests influence investigations. |
+| Work honestly and responsibly | Report findings accurately and take responsibility for actions. |
+| Be transparent and just | Make fair decisions and communicate honestly through appropriate channels. |
+| Rely on evidence | Base decisions on verified facts rather than assumptions. |
+| Continue learning | Keep knowledge and technical skills up to date. |
+
+### 12.8 HIPAA and patient information
+
+**HIPAA** stands for the **Health Insurance Portability and Accountability Act**. It is a US federal law established in 1996 that includes protections for certain healthcare information.
+
+**PHI** stands for **Protected Health Information**. It refers to individually identifiable health information held or transmitted by HIPAA-regulated covered entities and their business associates.
+
+Examples include:
+
+- Patient medical records.
+- Medical test results.
+- Treatment information.
+- Health insurance information.
+- Information about healthcare payments.
+
+If a hospital experiences a cybersecurity incident exposing patient information, security professionals may help the organisation:
+
+- Investigate the incident.
+- Identify what information was affected.
+- Protect remaining patient information.
+- Preserve relevant evidence.
+- Notify appropriate internal teams.
+- Support legally required breach notifications.
+
+**Important legal clarification:** HIPAA does not prohibit every disclosure of patient information without consent. It permits certain uses and disclosures under defined conditions. Its Breach Notification Rule establishes specific notification requirements when applicable.
+
+### 12.9 Main takeaway
+
+A cybersecurity professional must protect people and organisations through lawful, ethical, and evidence-based actions. Being technically capable of retaliating against an attacker does not make retaliation appropriate or authorised.
+
+---
+
+## 13. Scenario-Based Questions Covered
+
+These course questions reinforce how ethical principles should guide practical decisions.
+
+### 13.1 Ransomware incident at a hospital
+
+**Scenario:** A security analyst logs into a work computer and sees a ransom note. Files and applications are locked, indicating a ransomware attack.
+
+**Correct response:** Immediately contact your supervisor.
+
+**Why:** Follow the organisation's incident-response procedures and promptly notify the supervisor or designated incident-response team.
+
+- Initiating a counterattack is not an appropriate response and may be unlawful or escalate the incident.
+- Using a self-developed, unverified decryptor may cause further damage and is not an authorised response.
+- Contacting government agencies may be appropriate later through established reporting procedures, but immediate internal escalation comes first.
+
+**Remember:** Report promptly, follow the incident-response process, and avoid unauthorised actions.
+
+### 13.2 Unsecured patient files on a doctor's laptop
+
+**Scenario:** While investigating a doctor's laptop performance issue, you notice unsecured patient files visible on-screen instead of being handled within the medical practice's secure software.
+
+**Correct response:** Immediately secure the patient files.
+
+**Why:** The first responsibility is to protect confidential patient information and prevent unauthorised access. Follow approved procedures to protect the exposed information.
+
+- Submitting a formal complaint to Health and Human Services may be a separate reporting matter, but first follow the organisation's incident-reporting process.
+- Publicly shaming the doctor is unprofessional and may expose confidential information further.
+- Doing nothing leaves patient information at risk.
+
+**Remember:** Protect confidentiality first, then report through appropriate internal channels.
+
+### 13.3 Suspicious employee activity detected by a SIEM
+
+**Scenario:** An entry-level analyst at a pharmaceutical company receives SIEM alerts about unusual employee activity. Account activity shows confidential files being copied to an external folder linked to an unknown destination.
+
+**Correct response:** Follow provided procedures to address the issue.
+
+**Why:** The activity may indicate data leakage or an insider threat. The analyst must respond according to the organisation's established procedures.
+
+- Directly confronting the employee may interfere with an investigation or alert a potentially malicious insider.
+- Telling a supervisor but taking no other action may leave required response steps incomplete.
+- Reporting to company security personnel may be one part of the procedure, but the broadest correct answer is to follow the complete established procedure.
+
+**Remember:** Do not act independently or make assumptions. Follow documented procedures, preserve evidence, and escalate through authorised channels.
+
+---
+
+## 14. Day 06 Progress Update
+
+The following material has now been covered and recorded:
+
+- Security frameworks and security controls.
+- Security lifecycle and its four core framework components.
+- CIA Triad: Confidentiality, Integrity, and Availability.
+- Assets, threat actors, and least privilege.
+- NIST and the NIST Cybersecurity Framework.
+- Compliance and the distinction between laws, regulations, standards, frameworks, programmes, controls, and audit reports.
+- FERC-NERC, FedRAMP, CIS Controls, GDPR, PCI DSS, HIPAA, HITRUST, ISO/IEC 27001, SOC 1, SOC 2, GLBA, and SOX.
+- Protecting PII, data storage awareness, jurisdiction, legal counsel, and consequences of mishandling personal information.
+- Ethics in cybersecurity: confidentiality, privacy protections, laws, privileged access, unbiased investigations, and continuous learning.
+- Counterattacks, defence versus retaliation, CFAA, CISA, vigilantism, hacktivists, international considerations, and the Tallinn Manual.
+- PII, SPII, PHI, and HIPAA-related responsibilities.
+- Scenario-based decisions involving ransomware, exposed patient files, and suspicious employee data transfers.
+
+**Day 06 remains in progress.** Add subsequent lessons and scenarios to this same file as the learning continues. Do not mark the day complete until the user confirms the day's learning is finished.
